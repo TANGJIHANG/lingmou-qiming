@@ -5,7 +5,9 @@
 > 总集成/验收：项目负责人  
 > 参与人：A1［待填］、A2［待填］、B1［待填］、B2［待填］  
 > 第一轮只安排 4 人；其余 4 人不进入主开发，等本轮演示通过后再分第二轮。
-> GitHub（公开）：https://github.com/TANGJIHANG/lingmou-qiming
+> **统一 GitHub 仓库（公开）：** https://github.com/TANGJIHANG/lingmou-qiming  
+> 全部分工共用此仓库；组员首次克隆：`git clone https://github.com/TANGJIHANG/lingmou-qiming.git`  
+> A1 使用 `feat/firmware` 分支，B2 使用 `feat/vision` 分支；B1 数据放共享目录，编号和清单提交到仓库。
 
 ## 0. 本轮目标
 
