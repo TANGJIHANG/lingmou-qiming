@@ -1,0 +1,3 @@
+# 开发机上的 ESP32 工具链依赖（PlatformIO 使用项目内的 platformio.ini）
+platformio>=6.2
+esptool>=5.0

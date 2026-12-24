@@ -1,0 +1,44 @@
+# 灵眸启明 · 离线开发配置（阶段 0–1）
+# 所有阈值均为离线实验取值，接真实摄像头后需要重新标定。
+
+paths:
+  curated_places: data/curated/places365
+  curated_cmp: data/curated/cmp_facade
+  pairs: data/pairs
+  annotations: data/annotations
+  results: results
+
+matching:
+  method: ORB                 # 主方法：ORB；对照：SIFT
+  orb:
+    nfeatures: 1500
+    scale_factor: 1.2
+    nlevels: 8
+    fast_threshold: 20
+    edge_threshold: 31
+  sift:
+    nfeatures: 800            # 限特征数，避免 CPU 暴力匹配过慢
+  sift_flann: true            # SIFT 用 FLANN 加速
+  ratio: 0.75                 # Lowe ratio test
+  ransac_reproj_px: 5.0
+  knn: 2
+
+camera:
+  width_px: 640
+  height_px: 480
+  focal_px: 600.0             # 暂用估计值；接真实摄像头后做一次内参标定
+  reference_distance_m: 2.0   # 参照照片拍摄时与目标的距离（由用户填写/标定）
+
+guide:
+  arrival_m: 2.0              # 进入该距离判定“已到达”
+  arrival_tolerance_m: 0.3    # 到达判定留的余量
+  bearing_tolerance_deg: 5.0  # 居中判定容差
+  bearing_consistency_deg: 12.0  # 连续帧方位一致的最大跨度
+  speech_change_deg: 15.0     # 方位变化超过它才重新播报
+  speech_change_m: 1.0        # 距离变化超过它才重新播报
+  min_speech_interval_s: 2.0  # 两次播报的最小间隔
+  search_retry_s: 6.0         # 目标丢失后多久再给一次转向提示
+  max_distance_m: 12.0        # 超过该距离视为无有效读数
+  consecutive_frames: 3       # 连续有效帧数门槛
+  min_inliers: 47             # 匹配分数阈值（阶段 1 ORB 在 512px 输入上按 tune 划分选定，待阶段 2 复核）
+  min_inlier_ratio: 0.0       # 附加内点率门槛（可选）
