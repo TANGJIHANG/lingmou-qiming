@@ -5,7 +5,7 @@
 > 总集成/验收：项目负责人  
 > 参与人：A1［待填］、A2［待填］、B1［待填］、B2［待填］  
 > 第一轮只安排 4 人；其余 4 人不进入主开发，等本轮演示通过后再分第二轮。
-> GitHub（私有）：https://github.com/TANGJIHANG/lingmou-qiming
+> GitHub（公开）：https://github.com/TANGJIHANG/lingmou-qiming
 
 ## 0. 本轮目标
 
@@ -220,9 +220,9 @@ B2 的个人电脑只作为开发环境；最终必须把代码、配置和依�
 
 ### 4.2 当前前置动作
 
-当前项目目录已初始化为本地 Git 仓库，并已创建、绑定 **GitHub 私有仓库**：https://github.com/TANGJIHANG/lingmou-qiming
+当前项目目录已初始化为本地 Git 仓库，并已创建、绑定 **GitHub 公开仓库**：https://github.com/TANGJIHANG/lingmou-qiming
 
-- 仓库为私有，组员需要用自己的 GitHub 账号加入协作成员；
+- 仓库为公开，组员可直接克隆；如需提交代码，仍建议将成员加入协作者；
 - 组员首次克隆：
   ```powershell
   git clone https://github.com/TANGJIHANG/lingmou-qiming.git
@@ -243,7 +243,7 @@ B2 的个人电脑只作为开发环境；最终必须把代码、配置和依�
 
 ### 4.3 具体合并流程
 
-1. 本地和 GitHub 远程仓库均已建好（`main`，初始提交 `c8b2554`）；把组员 GitHub 账号加入协作成员，A1 和 B2 各克隆一份；
+1. 本地和 GitHub 远程仓库均已建好（`main`，初始提交 `c8b2554`）；组员可直接克隆，如需推送代码再把 GitHub 账号加入协作者；A1 和 B2 各克隆一份；
 2. B2 在自己的分支 `feat/vision` 开发，**12-29 之前至少 push 一次可运行版本**；
 3. B2 写清楚：提交 hash、运行命令、依赖、评测结果、已知问题；
 4. 负责人在团队电脑上拉取分支，先跑 B1 数据离线测试，再接 ESP32 实时流；
