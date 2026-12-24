@@ -4,6 +4,8 @@
 2026-12-22 起加入 ESP32-S3-CAM 硬件原型 bring-up。算法阶段的旧结果仍按“离线/仿真验证”
 口径记录；硬件阶段开始有实机测试结果，单独记录在 `docs/phase7_esp32cam_bringup.md`。
 
+> GitHub 仓库（私有）：https://github.com/TANGJIHANG/lingmou-qiming
+
 ## 1. 环境（2026-12-15 已装好并验证）
 
 - Python 3.10.11：`C:\Users\LEGION\AppData\Local\Programs\Python\Python310\python.exe`
