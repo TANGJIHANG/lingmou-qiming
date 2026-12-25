@@ -9,6 +9,7 @@
 > 全部分工共用此仓库；组员首次克隆：`git clone https://github.com/TANGJIHANG/lingmou-qiming.git`<br>
 > A1 使用 `feat/firmware` 分支，B 组使用 `feat/vision` 分支；C 组数据放共享目录，编号和清单提交到仓库。<br>
 > B 组单独算法分工说明书：[team_b_task_plan.md](team_b_task_plan.md)
+> C 组单独数据采集分工说明书：[team_c_task_plan.md](team_c_task_plan.md)
 
 ## 0. 本轮目标
 
@@ -113,6 +114,8 @@ A1、B2、C1 分别作为 A、B、C 组的进度对接人，只负责收集团�
 ### C1：真实门脸数据采集
 
 **说明：** C 组由原 B1 的数据采集职责独立成组，当前由 C1 承担；如后续增加成员，编号顺延 C2、C3，数据协议保持不变。
+
+**详细采集规范、命名/清单模板、时间表和交接卡见 [team_c_task_plan.md](team_c_task_plan.md)。**
 
 **目标：** 给 B 组一套真实、可追溯、能复现的门脸参考图和负样本，而不是继续使用电脑屏幕上的店铺图。C 组本轮不做算法，也不根据算法结果挑“好看”的图；按统一协议采集，B 组才能做可比较的实验。
 

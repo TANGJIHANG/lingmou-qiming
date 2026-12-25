@@ -88,7 +88,7 @@
 ├─ docs/              metrics.md、plan.md、phase1/2_3/3_4_report.md、
 │                     phase5_prestudy.md、phase6_hardware.md、
 │                     phase7_esp32cam_bringup.md、phase8_audio_imu_bringup.md、
-│                     team_task_plan.md、team_b_task_plan.md、speech_ab_protocol.md、demo_script.md、申报书补充段落
+│                     team_task_plan.md、team_b_task_plan.md、team_c_task_plan.md、speech_ab_protocol.md、demo_script.md、申报书补充段落
 ├─ src/
 │  ├─ matcher.py      特征/匹配/单应性/参考特征存取
 │  ├─ geometry.py     方位、距离公式
@@ -218,4 +218,5 @@ $py = "C:\Users\LEGION\AppData\Local\Programs\Python\Python310\python.exe"
 第一轮多组协作（A1 固件/通信、A2 硬件/电气；B 组 3 人负责算法开发；C 组 C1 负责真实门脸数据采集）的
 任务、目标、时间和验收标准，以及算法通过 Git 仓库在团队电脑上整合的流程，见
 `docs/team_task_plan.md`；B 组单独算法分工、推荐开发路线与交付要求见
-`docs/team_b_task_plan.md`。
+`docs/team_b_task_plan.md`；C 组单独数据采集分工、采集规范、时间表与交接要求见
+`docs/team_c_task_plan.md`。
