@@ -59,30 +59,30 @@
 
 ### 4.1 主流程
 
-1. **先基线（12-25）**  
+1. **先基线（12-25）**
    不改算法，先跑通现有入口：
    `python tools/demo.py --reference <一张 ref> --source image --input <图片>`
    记录 `n_good`、`n_inliers`、`inlier_ratio`、`match_ms` 和状态输出；保留一份失败截图/日志。
 
-2. **先离线评测（12-26）**  
-   由 B1 建 `tools/eval_real_doors.py`，按 `manifest.csv` 对 `ref`/`dev` 跑成表；先输出 baseline 结果，不急着改算法。  
+2. **先离线评测（12-26）**
+   由 B1 建 `tools/eval_real_doors.py`，按 `manifest.csv` 对 `ref`/`dev` 跑成表；先输出 baseline 结果，不急着改算法。
    评测表至少包含：目标编号、样本路径、是否识别、`n_inliers`、`inlier_ratio`、`homography_ok`、`match_ms`、失败类型。
 
-3. **再做错误分类（12-26）**  
+3. **再做错误分类（12-26）**
    把失败分成：过曝/欠曝、低纹理、角度变化、距离过远、误匹配、目标截断、动态模糊。B2 据此选择要改的方向，B1 维护失败案例表。
 
-4. **单变量改进（12-27）**  
+4. **单变量改进（12-27）**
    每次只改一个维度，B2 负责实现，B1 负责用同一批 `dev` 数据复测：
    - 图像预处理（如 CLAHE、缩放策略、曝光归一化）；
    - ORB/SIFT 特征数量、尺度、ratio test 阈值；
    - RANSAC 重投影阈值、最小内点数、匹配门控；
    - 状态机/防抖阈值（只改配置，并在报告中说明影响）。
 
-5. **多参考图（12-27–28，建议做）**  
-   B3 在 `feat/vision` 中新增多参考能力，同时保留 `--reference` 单图入口以及 `TargetMatcher`、`enroll_image`、`reference_to_features` 和原有结果字段。  
+5. **多参考图（12-27–28，建议做）**
+   B3 在 `feat/vision` 中新增多参考能力，同时保留 `--reference` 单图入口以及 `TargetMatcher`、`enroll_image`、`reference_to_features` 和原有结果字段。
    如果时间不够，明确记录“本轮只选 1 张 ref”，并报告其他参考图的效果差异，不能悄悄忽略。
 
-6. **最后接实时流（12-29–30）**  
+6. **最后接实时流（12-29–30）**
    在团队电脑上先离线、再接 ESP32：记录帧率、每帧处理时间、状态切换、误触发和过曝情况。实时效果与离线差异大时，先记录再做小范围调整，不要盲目调参。
 
 ### 4.2 实验优先级与禁忌
