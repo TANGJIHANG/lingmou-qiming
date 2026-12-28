@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-22T18:43:50+08:00",
+  "capture": {
+    "ok": true,
+    "count": 20,
+    "n": 20,
+    "mean_ms": 82.51,
+    "median_ms": 70.91,
+    "p95_ms": 144.2,
+    "min_ms": 42.91,
+    "max_ms": 163.64,
+    "width": 640,
+    "height": 480
+  },
+  "stream": {
+    "ok": true,
+    "open": true,
+    "read_ok": true,
+    "frames": 30,
+    "first_frame_ms": 76.01,
+    "mean_interval_ms": 40.88,
+    "median_interval_ms": 40.85,
+    "approx_fps": 24.46,
+    "width": 640,
+    "height": 480
+  },
+  "finished_at": "2026-12-22T18:43:53+08:00"
+}
